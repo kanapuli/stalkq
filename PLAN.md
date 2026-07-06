@@ -1,4 +1,4 @@
-# beanstalkd-rs — Implementation Plan
+# stalkq — Implementation Plan
 
 Each plan is sized for **≈30 minutes of focused work**, ends with a runnable/verifiable artifact (compile + test), and explicitly lists:
 

@@ -1,4 +1,4 @@
-# beanstalkd-rs — Specification
+# stalkq — Specification
 
 A reimplementation of [beanstalkd](https://github.com/beanstalkd/beanstalkd) (by Keith Rarick) in Rust. This is a learning / from-scratch reimplementation. Binary compatibility with the original beanstalkd wire protocol is a **primary** goal so that existing clients (e.g. `beanstalk-client`, `pystalk`, `beanstalkc`) work unmodified.
 
