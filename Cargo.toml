@@ -5,3 +5,5 @@ edition = "2024"
 
 [dependencies]
 thiserror = "2.0.18"
+generational-arena = "0.2.9"
+bytes = "1.12.1"
